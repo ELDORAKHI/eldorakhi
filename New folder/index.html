@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fizika Olami — Interaktiv Ma'lumotnoma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-default">
+    <div class="background-overlay"></div>
+    <div class="particles" id="particles"></div>
+
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">⚛️ Fizika Olami</h1>
+            <p class="subtitle">Koinot qonuniyatlarini o‘rganing. Kerakli mavzuni tanlang va batafsil ma'lumotga ega bo‘ling.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Bosh sahifa: Mavzular jadvali -->
+        <section id="topics-view" class="view active">
+            <div class="table-wrapper">
+                <div class="table-header-bar">
+                    <h2>Fizika bo‘limlari va mavzulari</h2>
+                    <input type="text" id="search-input" placeholder="Mavzuni qidirish (masalan: Nyuton, Kvant)..." aria-label="Mavzuni qidirish">
+                </div>
+                <table class="topics-table">
+                    <thead>
+                        <tr>
+                            <th>№</th>
+                            <th>Bo‘lim</th>
+                            <th>Mavzu nomi</th>
+                            <th>Asosiy formula</th>
+                            <th>Amal</th>
+                        </tr>
+                    </thead>
+                    <tbody id="topics-tbody">
+                        <!-- JS orqali to'ldiriladi -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Keyingi oyna: Tanlangan mavzu ma'lumotlari -->
+        <section id="detail-view" class="view hidden">
+            <button id="back-btn" class="btn-back">← Barcha mavzularga qaytish</button>
+            
+            <article class="detail-card">
+                <div class="detail-badge" id="detail-category">Bo‘lim</div>
+                <h2 id="detail-title">Mavzu nomi</h2>
+                
+                <div class="formula-box">
+                    <span class="formula-label">Asosiy formula:</span>
+                    <code id="detail-formula">F = m · a</code>
+                </div>
+
+                <div class="detail-content" id="detail-description">
+                    <!-- Mavzu matni -->
+                </div>
+
+                <div class="key-points">
+                    <h3>Muhim tushunchalar:</h3>
+                    <ul id="detail-points"></ul>
+                </div>
+
+                <div class="video-section">
+                    <h3>📺 Mavzuga doir YouTube video dars:</h3>
+                    <p class="video-note">Ushbu mavzuni yanada chuqurroq tushunish uchun quyidagi video manziliga o‘ting:</p>
+                    <a id="detail-youtube" href="#" target="_blank" rel="noopener noreferrer" class="youtube-link">
+                        <span class="yt-icon">▶</span>
+                        <span id="youtube-url-text">YouTube videoni ochish</span>
+                    </a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 Fizika Olami | Barcha fizik qonunlar bir joyda</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
